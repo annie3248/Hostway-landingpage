@@ -15,7 +15,7 @@ export function HeroSection() {
 
           <div className="relative flex justify-center">
             <img
-              src="images/hero-image.png"
+              src="/images/hero-image.png"
               alt="Professional woman working at desk with floating UI elements"
               width={700}
               height={600}

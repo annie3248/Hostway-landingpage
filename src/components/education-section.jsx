@@ -2,19 +2,19 @@ export function EducationSection() {
   const articles = [
     {
       title: "Is Your Website Saying The Right Thing?",
-      image: "/person-writing.png",
+      image: "/images/person-writing.png",
     },
     {
       title: "Improving Your SEO: A Guide For Beginners",
-      image: "/hands-typing-search.png",
+      image: "/images/hands-typing-search.png",
     },
     {
       title: "Common Website Design Mistakes",
-      image: "/website-wireframes-sketch.png",
+      image: "/images/website-wireframes-sketch.png",
     },
     {
       title: "July Book Look: Essential Books For Small Business Owners",
-      image: "/man-reading-green-book.png",
+      image: "/images/man-reading-green-book.png",
     },
   ];
 

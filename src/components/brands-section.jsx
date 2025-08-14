@@ -11,7 +11,7 @@ export function BrandsSection() {
             {/* Nutrisystem */}
             <div className="flex items-center justify-center h-20 w-48">
               <img
-                src="/generic-diet-system-logo.png"
+                src="/images/generic-diet-system-logo.png"
                 alt="Nutrisystem"
                 className="h-12 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity"
               />
@@ -20,7 +20,7 @@ export function BrandsSection() {
             {/* NIH National Cancer Institute */}
             <div className="flex items-center justify-center h-20 w-48">
               <img
-                src="/nih-national-cancer-institute-logo.png"
+                src="/images/nih-national-cancer-institute-logo.png"
                 alt="NIH National Cancer Institute"
                 className="h-14 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity"
               />
@@ -29,7 +29,7 @@ export function BrandsSection() {
             {/* Blackburn */}
             <div className="flex items-center justify-center h-20 w-48">
               <img
-                src="/blackburn-logo.png"
+                src="/images/blackburn-logo.png"
                 alt="Blackburn"
                 className="h-12 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity"
               />
@@ -38,7 +38,7 @@ export function BrandsSection() {
             {/* PIXELS */}
             <div className="flex items-center justify-center h-20 w-48">
               <img
-                src="/pixels-agency-logo.png"
+                src="/images/pixels-agency-logo.png"
                 alt="PIXELS"
                 className="h-12 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity"
               />

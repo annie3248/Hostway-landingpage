@@ -18,7 +18,7 @@ export function EmailToolsSection() {
           <div className="text-center">
             <div className="mb-8 relative h-64 flex items-center justify-center">
               <img
-                src="/microsoft-exchange-illustration.png"
+                src="/images/microsoft-exchange-illustration.png"
                 alt="Exchange illustration"
                 className="w-full h-full object-contain"
               />
@@ -38,7 +38,7 @@ export function EmailToolsSection() {
           <div className="text-center">
             <div className="mb-8 relative h-64 flex items-center justify-center">
               <img
-                src="/microsoft-office-worker.png"
+                src="/images/microsoft-office-worker.png"
                 alt="Microsoft 365 illustration"
                 className="w-full h-full object-contain"
               />
@@ -59,7 +59,7 @@ export function EmailToolsSection() {
           <div className="text-center">
             <div className="mb-8 relative h-64 flex items-center justify-center">
               <img
-                src="/secure-business-email.png"
+                src="/images/secure-business-email.png"
                 alt="Business Email illustration"
                 className="w-full h-full object-contain"
               />

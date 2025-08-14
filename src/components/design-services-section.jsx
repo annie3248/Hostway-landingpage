@@ -24,7 +24,7 @@ export function DesignServicesSection() {
 
           <div className="relative">
             <img
-              src="/template-gallery.png"
+              src="/images/template-gallery.png"
               alt="Website template gallery interface showing various design options"
               className="w-full h-auto rounded-lg shadow-lg"
             />

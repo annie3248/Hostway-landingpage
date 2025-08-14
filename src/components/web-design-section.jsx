@@ -31,7 +31,7 @@ export function WebDesignSection() {
             <div className="bg-gradient-to-br from-orange-300 to-orange-400 rounded-2xl p-8 shadow-lg">
               <div className="bg-gray-900 rounded-lg overflow-hidden shadow-xl">
                 <img
-                  src="images/website-mockup.png"
+                  src="/images/website-mockup.png"
                   alt="Website mockup showing Delicious To Go restaurant website"
                   width={600}
                   height={400}
